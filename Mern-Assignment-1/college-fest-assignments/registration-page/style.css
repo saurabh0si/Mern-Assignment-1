@@ -1,0 +1,242 @@
+:root {
+  --ink: #14213d;
+  --paper: #eef2f7;
+  --amber: #fca311;
+  --amber-dark: #e08e0b;
+  --text: #1f2937;
+  --border: #cfd8e3;
+  --error: #c62828;
+  --success: #2e7d32;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: #fff;
+  text-align: center;
+  padding: 3.5rem 2rem 3rem;
+  border-bottom: 6px solid var(--amber);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.site-header p {
+  position: relative;
+  margin: 0;
+  padding-top: 1rem;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  opacity: 0.9;
+}
+
+.site-header p::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--amber);
+}
+
+.page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1.5rem;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 2.75rem 2.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(20, 33, 61, 0.08);
+}
+
+.form-card h2 {
+  margin: 0 0 1.75rem;
+  font-size: 1.6rem;
+  color: var(--ink);
+}
+
+.field {
+  border: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  min-width: 0;
+}
+
+.field label,
+.field legend {
+  display: block;
+  padding: 0;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: var(--ink);
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="tel"],
+.field select {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font: inherit;
+  color: var(--text);
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 3px solid rgba(252, 163, 17, 0.45);
+  outline-offset: 1px;
+  border-color: var(--amber);
+}
+
+.radio-group {
+  display: flex;
+  gap: 2rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 400;
+  margin: 0;
+  padding: 0.5rem 0;
+  cursor: pointer;
+}
+
+.radio-option input {
+  accent-color: var(--ink);
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+}
+
+.message {
+  min-height: 1.6rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.message.error {
+  color: var(--error);
+}
+
+.message.success {
+  color: var(--success);
+}
+
+.register-btn {
+  width: 100%;
+  padding: 1.05rem 1.5rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--amber);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.register-btn:hover {
+  background: var(--amber-dark);
+  color: #fff;
+}
+
+.register-btn:active {
+  transform: translateY(1px);
+}
+
+.event-banner {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 2.5rem auto 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.site-footer {
+  background: var(--ink);
+  color: #c9d3e3;
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 2.5rem 1.25rem 2.25rem;
+  }
+
+  .site-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .site-header p {
+    font-size: 1rem;
+  }
+
+  .page {
+    padding: 2rem 1rem;
+  }
+
+  .form-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .register-btn {
+    padding: 1.1rem 1.5rem;
+  }
+
+  .site-footer {
+    padding: 1.25rem 1rem;
+  }
+}

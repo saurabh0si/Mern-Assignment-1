@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for Circuit Fest 2026, the annual tech fest of our college.">
+  <title>Register | Circuit Fest 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Circuit Fest 2026</h1>
+    <p>The annual tech fest of our college</p>
+    <img class="event-banner" src="banner.svg" alt="Circuit Fest 2026 tech fest banner with a glowing circuit chip">
+  </header>
+
+  <main class="page">
+    <section class="form-card" aria-labelledby="form-title">
+      <h2 id="form-title">Event Registration</h2>
+
+      <form id="registration-form" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Ananya Sharma"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@college.edu"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile Number</label>
+          <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="10-digit number"
+            inputmode="numeric"
+            autocomplete="tel"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="event">Select Event</label>
+          <select id="event" name="event" required>
+            <option value="" selected disabled>Choose an event</option>
+            <option value="hackathon">Hackathon</option>
+            <option value="robowars">Robo Wars</option>
+            <option value="paper-presentation">Paper Presentation</option>
+            <option value="web-design">Web Design Challenge</option>
+          </select>
+        </div>
+
+        <fieldset class="field">
+          <legend>Year of Study</legend>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="year" value="1st" required>
+              1st Year
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="year" value="2nd" required>
+              2nd Year
+            </label>
+          </div>
+        </fieldset>
+
+        <p id="message" class="message" role="alert"></p>
+
+        <button type="submit" class="register-btn">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Circuit Fest. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
